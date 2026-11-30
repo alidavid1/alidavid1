@@ -1,4 +1,4 @@
-# Hi there, I'm Ali Davut Eskiocak 👋
+# Hi, I'm Ali Davut
 
 Senior Computer Engineering student at **Istanbul Technical University (ITU)**. Currently working on enterprise IT infrastructure & automation at **Mercedes-Benz Türk**, with a strong focus on transitioning into **IT Infrastructure & Internal AI Automation**.
 
