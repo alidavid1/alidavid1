@@ -8,8 +8,8 @@ Senior Computer Engineering student at **Istanbul Technical University (ITU)**. 
 
 - **Python**: I use Python in my university coursework and am currently developing my graduation project in Predictive Maintenance. I also automate processes at Mercedes-Benz using Python.
 - **C / C++**: At ITU, we learn core programming concepts in C++. I also use C++ for competitive programming.
-- **SQL**: Database querying, log analysis (ArcSight), and IT asset lifecycle tracking.
-- **HTML / CSS / JS**: I built my personal portfolio website and developed the "GoUnbound" platform for adventure seekers.
+- **SQL**: Database querying, log analysis, and IT asset lifecycle tracking.
+- **HTML / CSS / JS**: I built my personal portfolio website and developed the "gounbound.app"  platform for adventure seekers.
 
 ---
 
